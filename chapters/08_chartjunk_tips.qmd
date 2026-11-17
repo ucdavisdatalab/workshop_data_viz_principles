@@ -1,12 +1,15 @@
-Quick Tips for Better Plots
-===========================
+---
+aliases:
+  - ../quick-tips-for-better-plots.html
+---
 
-* If the “story” is simple, keep it simple. 
-* If the “story” is complex, make it look simple. 
+# Quick Tips for Better Plots
+
+* If the “story” is simple, keep it simple.
+* If the “story” is complex, make it look simple.
 * Tell the truth – don’t distort the data.
 
-Get Rid of Chartjunk
---------------------
+## Get Rid of Chartjunk
 
 An easy way to instantly improve your plots is to eliminate superfluous
 material. Extra tick marks and grid lines; unnecessary text and arrows; decimal
@@ -14,8 +17,8 @@ places beyond the measurement error of the level of difference; cute little
 butterfly clipart: this **chartjunk** has no meaning and it clutters up a
 chart, making it hard for your viewer to see what's most important - your data.
 The amount of 'ink' on your figure should directly correspond with the amount
-of data you present. If it doesn't, you have a lot of chartjunk. (Evidence
-#10298 that pie charts are never a good choice.)
+of data you present. If it doesn't, you have a lot of chartjunk.
+(Evidence #10298 that pie charts are never a good choice.)
 
 Try these de-cluttering steps to improve your charts:
 
@@ -29,13 +32,12 @@ Try these de-cluttering steps to improve your charts:
 * Cleanup and rename axis labels to be intuitive
 * Replace the title with something informative
 * Label the data directly using the principle of proximity
-* Leverage consistent color and other aesthetics 
+* Leverage consistent color and other aesthetics
 
 Creating visual order and reducing chartjunk will dramatically improve your
-graphic by helping your data stand out. 
+graphic by helping your data stand out.
 
-Facilitate Comparisons
--------------------------
+## Facilitate Comparisons
 
 * Avoid having the graph elements interfere with the data
 * Juxtapose or supepose plots (using the same scales)
@@ -52,8 +54,7 @@ data. If you data only has two dimensions (say number of students in STEM by
 gender identity), your figure could reasonably use points, rarely area, and
 never volume. (I'm looking at you, 3D pie chart.)
 
-Create Information-Rich Plots
------------------------------
+## Create Information-Rich Plots
 
 Data visualizations cannot exist without text. They require context to infer
 meaning. Ask yourself:
@@ -63,8 +64,7 @@ meaning. Ask yourself:
 * Are the legends and labels clear and intuitive?
 * Are important reference lines and points labeled?
 
-Practice
---------
+## Practice
 
 Just as an author edits before publishing the novel, and an artist sketches
 before making the masterpiece, plotting is an iterative process. Proofread for
@@ -72,4 +72,4 @@ clarity and consistency. Check whether your plots pass the expressiveness and
 effectiveness tests. Does a viewer draw the same conclusions from the figure
 that you do?
 
-Here's a [cheatsheet checklist from this reader](https://docs.google.com/document/d/1rwoa8XPgvTKHE5Weh9RhrO8igfJ6E8bqyZtddZpwomc/edit?usp=sharing] to help you design and improve your data visualizations. Happy plotting!
+Here's a [cheatsheet checklist from this reader](https://docs.google.com/document/d/1rwoa8XPgvTKHE5Weh9RhrO8igfJ6E8bqyZtddZpwomc/edit?usp=sharing) to help you design and improve your data visualizations. Happy plotting!

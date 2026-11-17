@@ -1,12 +1,16 @@
-Introduction
-=============
+---
+aliases:
+  - ../introduction.html
+---
+
+# Introduction
 
 Data visualization is the graphical display of abstract information to help us
 make sense of phenomena and to communicate these findings. It is a powerful
 tool to help us uncover and share the stories of our data. Visualizations help
 us retain and analyze all the information in our data, uncover and share our
 insights, and describe our research in a useful way. *If a picture is worth a
-thousand words, then a good data visualization is worth millions.* 
+thousand words, then a good data visualization is worth millions.*
 
 But, how many of us have ever taken a course explicitly on data visualization?
 It’s typically not taught in standard data analysis courses, yet it is a
@@ -15,14 +19,13 @@ into the what, how, and why of data visualization and describe some best
 practices that you can immediately implement into your research workflows.
 Along the way we’ll also focus on building up our collective data literacy
 skills, and employ critical approaches to produce science that is more robust,
-transparent, and equitable. 
+transparent, and equitable.
 
 
-A Brief History of Data Visualization
--------------------------------------
+## A Brief History of Data Visualization
 
 <center>
-![](./img/workshop_data_visualization_timeline_data_viz_wikipedia.png)<br>
+![](/images/workshop_data_visualization_timeline_data_viz_wikipedia.png){fig-alt="Timeline titled 50 Years of Data Visualization, running from the 1970s to the 2010s and marking milestones such as Tufte, the Grammar of Graphics, and Marimekko and candlestick charts."}<br>
 *[Image by Jose Barcelona - Own work, CC BY-SA
 4.0](https://commons.wikimedia.org/w/index.php?curid=96668758)*
 </center><br>
@@ -42,7 +45,7 @@ which accurately illustrates the distribution of geological resources in a
 region in Egypt. These earliest forms of data visualization served purposes of
 navigating culture and living within society - from accounting to agriculture,
 transportation, religion, and medicine. They were used to help us explore and
-understand natural phenomena and the workings of the universe. 
+understand natural phenomena and the workings of the universe.
 
 The French philosopher Rene Descartes is attributed as developing the precursor
 to today’s modern plot in the 17th century - a two-dimensional coordinate
@@ -57,17 +60,16 @@ relationship with knowledge and information, playing a strong role in how we
 collect, analyze, store and visualize data. As we gather more and more complex
 data, we seek more ways to visualize its meaning and in the 19th and 20th
 centuries we see an explosion of chart types and techniques for communicating
-with statistical graphics. 
+with statistical graphics.
 
 For a more complete history of data visualization, check out ["Milestones in
 the history of thematic cartography, statistical graphics, and data
 visualization"](https://link.springer.com/chapter/10.1007/978-3-540-33037-0_2),
-by M. Friendly. 
+by M. Friendly.
 
 In particular, check out the following famous data visualizations.
 
-Famous Data Viz
-------------------------
+## Famous Data Viz
 
 **Florence Nightingale**, the "mother of nursing," produced in 1857 a rose
 diagram depicting seasonal sources of British soldier's fatalities in the
@@ -76,7 +78,7 @@ disease in a hospital (blue shading) rather than from their wounds (black
 shading). This image is credited with helping to persuade the British
 government to improve conditions in military hospitals.
 
-![](./img/nightingale_mortality_fig.jpg)
+![](/images/nightingale_mortality_fig.jpg){fig-alt="Florence Nightingale's rose diagram of the causes of mortality in the British army in the East, 1854 to 1856. Large blue wedges for deaths from disease dwarf the wedges for deaths from wounds."}
 
 **John Snow**, a London physician, traced the source of an 1854 cholera
 outbreak in Soho. By examining the locations of reported cholera deaths, Snow
@@ -93,7 +95,7 @@ epidemiology." Learn more about the history of the map in this recent [post by
 Kenneth
 Field](https://www.esri.com/arcgis-blog/products/arcgis-pro/mapping/something-in-the-water-the-mythology-of-snows-map-of-cholera/).
 
-![](./img/snow_london_cholera_map.jpg)
+![](/images/snow_london_cholera_map.jpg){fig-alt="John Snow's 1854 map of Soho streets, with stacked black bars marking cholera deaths clustered around the Broad Street pump."}
 
 Lastly, no discussion of the history of data visualization is complete without
 a nod to Charles Minard's acclaimed depiction of Napoleon Bonaparte's ill-fated
@@ -105,13 +107,13 @@ band is tied to temperature and time scales, and shows the path of Napoleon's
 retreat from Moscow and shinking army size during the bitterly cold winter.
 
 <center>
-![](./img/Tufte_napoleon_march_minard.gif)
+![](/images/Tufte_napoleon_march_minard.gif){fig-alt="Charles Minard's 1869 map of Napoleon's march on Moscow. A thick tan band for the advancing army narrows as it moves east, and a thin black band shows the retreat, with a temperature chart below."}
 </center>
 
 This image has also been recreated with modern plotting software, including the
 ggplot2 package in R.
 
-![](./img/wickham_napoleon_march.jpg)
+![](/images/wickham_napoleon_march.jpg){fig-alt="A ggplot2 recreation of Minard's chart, with gray and red lines of varying width for the advance and retreat of Napoleon's army."}
 <center>
 *(from ggplot2: Grammar of Graphics in R by Hadley Wickam)*
 </center>

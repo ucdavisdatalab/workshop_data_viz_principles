@@ -1,10 +1,14 @@
-Before You Viz, Make a Plan
-===========================
+---
+aliases:
+  - ../before-you-viz-make-a-plan.html
+---
+
+# Before You Viz, Make a Plan
 
 Modern software makes it easy to quickly create a plot. But before you fire up
 your computer and start plotting, **stop and think.** Write out your
 visualization plan. This will save you time in the long run, and result in a
-more robust data visualization. 
+more robust data visualization.
 
 Ask yourself:
 
@@ -18,18 +22,17 @@ Ask yourself:
 *How many plots you need is always the wrong question. You need exactly as many
 as you need to tell your story.*
 
-Purpose
--------
+## Purpose
 
 First, identify **why** you are making a visualization. We use data
 visualizations in different ways across the iterative steps of the research
 data pipeline:
 
-![](./img/research_data_pipeline_viz.png)
+![](/images/research_data_pipeline_viz.png){fig-alt="Diagram of the research data pipeline as a row of arrows: Collect, Clean, Explore, Analyze, Confirm, Validate, Communicate."}
 
 * **Collection** - plots can help us understand who, what, and where the data
   represent. It can help us track our progress, and help us project required
-  effort to complete this phase of the project. 
+  effort to complete this phase of the project.
 * **Cleaning** - plotting is a quick and effective way to spot errors in our
   data. It allows us to grasp the extent of issues such as outliers and missing
   data.
@@ -50,8 +53,7 @@ data pipeline:
   “get right,” because we don’t always remember to design the visual to speak
   specifically to who we are sharing it with.
 
-Audience
---------
+## Audience
 
 Who are you making the data visualization for? There is no such thing as a
 “generic” data visualization. Are you making the figure for **yourself** to
@@ -65,8 +67,7 @@ help you think through the following steps to create something of value for
 your intended purpose. It will also help you determine how effort is needed to
 compose a plot to achieve your goal.
 
-Medium
-------
+## Medium
 
 There are always constraints when creating a data visualization. It’s best to
 discover these before you start, rather than after you’ve created a beautiful
@@ -97,8 +98,7 @@ Checklist:
 * resolution?
 * color?
 
-Tools
------
+## Tools
 
 At the [UC Davis DataLab](https://datalab.ucdavis.edu), we advocate for the use
 of open-source software and scripting languages for data-driven research
@@ -120,7 +120,7 @@ overnight. If your conference talk is tomorrow, using familiar software like
 Excel for plotting can be fine, especially if you know some [tricks to clean up
 and customize the appearance of your plots][tricks].*
 
-[tricks]: https://ucdavisdatalab.github.io/workshop_data_viz_principles/quick-tips-for-better-plots.html#get-rid-of-chartjunk
+[tricks]: 08_chartjunk_tips.qmd#get-rid-of-chartjunk
 
 Here's a non-exhaustive list of open source tools we recommend for data
 visualization:
@@ -129,10 +129,10 @@ visualization:
     * ggplot for [R][ggplot2], [Python][plotnine], and [Julia][gadfly]
     * [Seaborn][] for Python
 * Geospatial visualizations:
-    * [QGIS](https://qgis.org/) 
+    * [QGIS](https://qgis.org/)
 * Dynamic and interactive visualizations:
     * [Leaflet](https://leafletjs.com/) for mapping
-    * [D3](https://d3js.org/) 
+    * [D3](https://d3js.org/)
     * Plotly for [R](https://plotly.com/r/), [Python](https://plotly.com/python/), and [Julia](https://plotly.com/julia/)
     * Bokeh for [R][rbokeh] and [Python][bokeh]
 
@@ -143,8 +143,7 @@ visualization:
 [rbokeh]: https://hafen.github.io/rbokeh/
 [bokeh]: https://docs.bokeh.org/en/latest/
 
-Message
--------
+## Message
 
 Research is storytelling with data. Every data visualization is an important
 piece of that story. It may help you confirm (or reject) a hypothesis, discover
@@ -153,7 +152,7 @@ statistical graphics is like writing a novel - you get to decide who and what
 will be featured in your data story. And, just like one page of a novel, your
 data visualization alone doesn’t tell the whole story. Every data visualization
 should contain the details required for explanation, and they require
-narratives. 
+narratives.
 
 Write out captions for each plot before you make it. What does the
 plot show? After creating the plot, go back and update the caption with the
@@ -166,8 +165,7 @@ talk](http://ted.com/talks/hans_rosling_the_best_stats_you_ve_ever_seen) on
 socio-economic metrics across the "developing world" for an example of how data
 visualization can tell complex and impactful data stories.
 
-Critical Approaches
--------------------
+## Critical Approaches
 
 **Don’t skip this step.** It’s last on this list but is the most important on
 your journey to making useful data visualizations. Data are information, and
@@ -183,7 +181,7 @@ the features of your data:
 * **Who will your data visualizations affect? What groups are left out?** How
   does this affect the story your data tells? How might someone misrepresent or
   misunderstand your story? [Bring back the
-  bodies](https://mitpress.mit.edu/books/data-feminism). 
+  bodies](https://mitpress.mit.edu/books/data-feminism).
 
 Conducting these connotative and denotative explorations of your data will not
 only result in a more robust visualization, but will make you a better

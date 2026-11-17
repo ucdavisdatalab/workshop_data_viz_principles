@@ -1,8 +1,11 @@
-References and Additional Resources
-===================================
+---
+aliases:
+  - ../references-and-additional-resources.html
+---
 
-Articles
---------
+# References and Additional Resources
+
+## Articles
 
 Mickinlay, Jock. 1986. Automating the design of graphical presentations of
 relational information. ACM Transactions on Graphics.
@@ -10,13 +13,12 @@ https://doi.org/10.1145/22949.22950
 
 Cleveland, William S. & Kleiner, Beat. 1975. A Graphical Technique for
 Enhancing Scatterpiots with Moving Statistics. In Proceedings of the Annual
-Meeting. Atlanta, GA. 
+Meeting. Atlanta, GA.
 
 Fisher, Ronald Alymer. (1915). Theory of Statistical Estimation. Proceedings of
 the Cambridge Philosophical Society. 22. 700-725.
 
-Websites
---------
+## Websites
 
 [Milestones in the history of thematic cartography, statistical graphics, and
 data visualization](https://www.datavis.ca/milestones/)
@@ -31,8 +33,7 @@ data visualization](https://www.datavis.ca/milestones/)
 
 [Perception in data viz, a CS viewpoint](https://www.csc2.ncsu.edu/faculty/healey/PP/)
 
-Books and Chapters
--------------------
+## Books and Chapters
 
 Cleveland, William. 1994. The elements of graphing data, 2nd edition. Hobart
 Press.
@@ -54,14 +55,13 @@ adventures](https://press.princeton.edu/books/paperback/9780691134055/graphic-di
 Wilkinson, Leland. 2005. The Grammar of Graphics, 2nd ed.. Springer. New York.
 Yau, Visualize this: The flowing data guide to design, visualization, and statistics
 
-Historical Books
------------------
+## Historical Books
 
 Bertin, Jacques. 1983. Semiology of Graphics. University of Wisconsin Press.
 Madison, WI. (trans. W. Berg) 1967
 
 Descartes, Réne. 1637. La Géométrie. In Discours de la Méthode. Essellier.
-Paris. 
+Paris.
 
 Minard, Charles Joseph. 1861. Des Tableaux Graphiques et des Cartes
 Figuratives. E. Thunot et Cie. Paris.
@@ -70,7 +70,7 @@ Playfair, William. 1786. Commercial and Political Atlas: Representing, by
 Copper-Plate Charts, the Progress of the Commerce, Revenues, Expenditure, and
 Debts of England, during the Whole of the Eighteenth Century. Corry. London.
 
-Snow, John. 1855. On the Mode of Communication of Cholera. (n.p.). London. 
+Snow, John. 1855. On the Mode of Communication of Cholera. (n.p.). London.
 
 Tukey, John Wilder. 1977. Exploratory Data Analysis. Addison-Wesley. Reading,
 MA.
@@ -80,8 +80,7 @@ distributions. In Contributions to Probability and Statistics: Essays in Honor
 of Harold Hotelling](https://www.jstor.org/stable/1558734?seq=1) (I. Olkin et
 al., eds.) 448–485. Stanford Univ. Press.
 
-R Graphics References
----------------------
+## R Graphics References
 
 Murrell, R Graphics
 
@@ -90,4 +89,3 @@ Sarkar, Multivariate data visualization with R
 Wickham, Hadley. (2009). ggplot2: Elegant graphics for data analysis. Springer.
 
 [The R Graphical Manual](https://www.imsbio.co.jp/RGM/R_image_list)
-

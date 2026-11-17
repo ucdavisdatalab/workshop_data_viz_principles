@@ -1,5 +1,9 @@
-What is Data Visualization?
-===========================
+---
+aliases:
+  - ../what-is-data-visualization.html
+---
+
+# What is Data Visualization?
 
 At their core, data visualizations are products that:
 
@@ -19,15 +23,14 @@ well, our emphasis is on creating judicious and accurate statistical graphics.
 2013](https://www.jstor.org/stable/43304809?seq=1).)*
 
 
-Why visualization?
-------------------
+## Why visualization?
 
 There are lots of ways to represent our data. In fact, tables are often the
 most common way to report data, and they are great at conveying exact values.
 But, interpretation of data displayed in a table is largely up to the viewer.
 It’s hard to perceive the overall summary of the data from a table, unless it’s
 really simple and, in that case, you often don’t even need a table and can just
-report those statistics as text. 
+report those statistics as text.
 
 Data visualization, on the other hand, takes advantage of our ability to
 process information by shifting the balance between our natural perceptive and
@@ -49,10 +52,9 @@ Gelman](http://www.stat.columbia.edu/~gelman/research/published/dodhia.pdf).*
 Ultimately, the utility of a data visualization depends on how well it's
 composed.
 
-Good data visualizations
--------------------------
+## Good data visualizations
 
-* Provide rapid access to data. 
+* Provide rapid access to data.
 * Faithfully represent the data and tell a story.
 * Are expressive.
 * Are effective.
@@ -72,13 +74,12 @@ Want to feel inspired? Check out [Information is
 Beautiful](https://informationisbeautiful.net/) and [Flowing
 Data](https://flowingdata.com/).
 
-![](./img/IIB_Best-In-Show_1276x2.png)
+![](/images/IIB_Best-In-Show_1276x2.png){fig-alt="Information is Beautiful's Best in Show chart, a scatterplot of dog breeds drawn as dog silhouettes, placed by popularity and a data score and colored by breed category."}
 <center>
 [Source](https://informationisbeautiful.net/visualizations/best-in-show-whats-the-top-data-dog/)
 </center>
 
-Bad data visualizations
-------------------
+## Bad data visualizations
 
 * Have too much, or too little, information.
 * Are inconsistent.
@@ -90,7 +91,7 @@ Have you ever seen a pie chart where the labeled slices add up to something
 other than 100%? That's a poorly executed data visualization. Goal: don't end
 up on [WTF Viz](https://viz.wtf/).
 
-![](./img/wtf_viz_tumblr_qqfe5kmQze1sgh0voo1_1280.jpg)
+![](/images/wtf_viz_tumblr_qqfe5kmQze1sgh0voo1_1280.jpg){fig-alt="Newspaper clipping of a reader poll pie chart labeled Yes 44% and No 56%, where the slice sizes do not match the percentages."}
 <center>
 [Source](https://viz.wtf/post/646651837987061760/the-star-herald-starherald-has-a-daily-poll)
 </center>

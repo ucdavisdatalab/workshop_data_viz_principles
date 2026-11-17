@@ -1,5 +1,9 @@
-Types of Statistical Graphics
-=============================
+---
+aliases:
+  - ../types-of-statistical-graphics.html
+---
+
+# Types of Statistical Graphics
 
 You are now ready to make your plot! You can combine marks and channels to
 create nearly any plot type, and there are many established types of
@@ -8,8 +12,7 @@ has its benefits, and drawbacks, based on how it encodes your data. *Match the
 chart type to your data - and what you want it to show - and not the other way
 around.*
 
-Step 1: Identify Your Data Type
--------------------------------
+## Step 1: Identify Your Data Type
 
 Data can be quantitative or qualitative. Quantitative data is either continuous
 (numerical data like height and weight), or discrete (constrained values, such
@@ -18,8 +21,7 @@ as the number of children in a family). Qualitative data can be ordered
 such as movie star ratings), or nominal (categories that have no meaningful
 order, such as gender).
 
-Step 2: Determine Your Functional Approach
--------------------------
+## Step 2: Determine Your Functional Approach
 
 Ask ask yourself:
 
@@ -32,8 +34,7 @@ Ask ask yourself:
 * How can you modify the graphical marks and channels to support faster
   queries?
 
-Step 3: Select a Plot Type
---------------------------
+## Step 3: Select a Plot Type
 
 Now that you've identified your data types and what you need your visualization
 to show, explore your different chart type options! Start with this nifty tool
@@ -41,7 +42,7 @@ by [from Data to Viz](https://www.data-to-viz.com/). Select your data type(s)
 and click through for the pros, cons, and alternate options for a bevy of
 charts.
 
-![](./img/from_data_to_viz_screengrab.PNG)
+![](/images/from_data_to_viz_screengrab.PNG){fig-alt="Screenshot of the From Data to Viz decision tree, which branches from data type to suggested chart types."}
 
 For example, if you want to enable acurate comparisons of individual
 quantitative values and their relationships, try a scatterplot or a chart with
@@ -81,7 +82,7 @@ employed).
   letters and cover more area - our eyes don't intuitively parse out word
   height from length.
 * **Pie chart** - uses relative frequencies to show how large each category is
-  in relation to the whole. 
+  in relation to the whole.
  *Pie charts are grudgingly listed here because you will see them in the wild,
  but resist the temptation to use them!* Based on our visual perception, pie
  charts are inherently problematic because they encode values as visual
@@ -123,8 +124,7 @@ Geospatial data visualization by nature is complex and encodes a lot of
 attributes - and [it has its own
 workshop.](https://datalab.ucdavis.edu/eventscalendar/dsi-workshop-geospatial-data-visualization/)
 
-Step 4: Iterate
----------------
+## Step 4: Iterate
 
 Create your visual, and run through step 2 again keeping in mind the principles
 of visual perception, effectiveness and efficiency. Does it meet your needs? If

@@ -1,37 +1,6 @@
----
-title: Principles of Data Visualization
-author: [Pamela Reynolds, Tyler Shoemaker]
-date: "`r Sys.Date()`"
+# Overview {.unnumbered}
 
-github-repo: ucdavisdatalab/workshop_data_viz_principles
-url: "https://ucdavisdatalab.github.io/workshop_data_viz_principles/"
-
-site: "bookdown::bookdown_site"
-knit: "bookdown::render_book"
-output:
-  bookdown::gitbook:
-    config:
-      toc:
-        before: |
-          <li><a href="https://datalab.ucdavis.edu/">
-            <img src="https://datalab.ucdavis.edu/wp-content/uploads/2019/07/datalab-logo-full-color-rgb-1.png" style="height: 100%; width: 100%; object-fit: contain" />
-          </a></li>
-          <li><a href="./" style="font-size: 18px">Principles of Data Visualization</a></li>
-        after: |
-          <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">
-            <img alt="CC BY-SA 4.0" src="https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg" style="float: right; padding-right: 10px;" />
-          </a>
-        collapse: section
-      sharing: no
-      view: https://github.com/ucdavisdatalab/workshop_data_viz_principles/blob/main/%s
-      edit: https://github.com/ucdavisdatalab/workshop_data_viz_principles/edit/main/%s
----
-
-# Overview {-}
-
-Objectives
-----------------------------
-
+:::{.callout-note title="Learning Goals" collapse="false"}
 By the end of this workshop, you should be able to:
 
 * Explain when, and why, to use a data visualization
@@ -42,9 +11,9 @@ By the end of this workshop, you should be able to:
 * Critically review a plot to meet responsible data science standards
 * Know where to go for more resources on making accessible and equitable data
   visualizations
+:::
 
-Prerequisites
--------------
+## Prerequisites
 
 This workshop is intended for researchers who are actively working with data.
 It covers material in a tool-agnostic way, with the intent that researchers may
@@ -63,8 +32,7 @@ visualizations in the data science domain.
 
 [research toolkits]: https://datalab.ucdavis.edu/research-toolkits/
 
-About This Reader
------------------
+## About This Reader
 
 This reader provides additional background information as a reference for
 learners to better understand and practice the concepts that instructors will
