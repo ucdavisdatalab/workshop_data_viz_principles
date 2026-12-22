@@ -19,8 +19,7 @@ patterns and discrepancies. We use statistical graphs to communicate our
 research results, often for viewers who are already immersed or interested in
 the problem. While many topics within this reader will apply to infoviz as
 well, our emphasis is on creating judicious and accurate statistical graphics.
-*(For more info comparing infoviz and statistical graphs, see [Gelman and Unwin
-2013](https://www.jstor.org/stable/43304809?seq=1).)*
+*(For more info comparing infoviz and statistical graphs, see @gelman2013.)*
 
 
 ## Why visualization?

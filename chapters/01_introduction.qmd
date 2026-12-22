@@ -101,7 +101,7 @@ Lastly, no discussion of the history of data visualization is complete without
 a nod to Charles Minard's acclaimed depiction of Napoleon Bonaparte's ill-fated
 invasion of Russia. Edward Tufte declared in his popular 1983 book *The Visual
 Display of Quantitative Information* that **Napoleon's March** "may well be the
-best statistical graphic ever produced." The thick band denotes the size of the
+best statistical graphic ever produced" [@tufte1983]. The thick band denotes the size of the
 army at each position, beginning at the Polish-Russian border. The dark lower
 band is tied to temperature and time scales, and shows the path of Napoleon's
 retreat from Moscow and shinking army size during the bitterly cold winter.
@@ -115,5 +115,5 @@ ggplot2 package in R.
 
 ![](/images/wickham_napoleon_march.jpg){fig-alt="A ggplot2 recreation of Minard's chart, with gray and red lines of varying width for the advance and retreat of Napoleon's army."}
 <center>
-*(from ggplot2: Grammar of Graphics in R by Hadley Wickam)*
+*[from @wickham2010]*
 </center>

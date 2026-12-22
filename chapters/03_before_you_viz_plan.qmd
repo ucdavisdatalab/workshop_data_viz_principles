@@ -38,7 +38,7 @@ data pipeline:
   data.
 * **Exploration** - plots are a powerful tool for exploratory data analysis
   (EDA). Plots help us identify patterns, summarize variables and
-  relationships. (see [Tukey 1960](https://www.jstor.org/stable/1558734?seq=1))
+  relationships. [see @tukey1960]
 * **Confirmation** - plots also help us conduct confirmatory data analysis
   (CDA). We can plot diagnostics like the model fit, residuals, and model
   comparisons that confirm whether a model is correct. CDA is an iterative
@@ -180,8 +180,8 @@ the features of your data:
   them?
 * **Who will your data visualizations affect? What groups are left out?** How
   does this affect the story your data tells? How might someone misrepresent or
-  misunderstand your story? [Bring back the
-  bodies](https://mitpress.mit.edu/books/data-feminism).
+  misunderstand your story? Bring back the
+  bodies [@dignazio2020].
 
 Conducting these connotative and denotative explorations of your data will not
 only result in a more robust visualization, but will make you a better

@@ -71,7 +71,7 @@ design more intuitively useful plots.
 
 <center>
 ![](/images/workshop_data_visualization_stevens_law_munzer_figure.PNG){fig-alt="Stevens' power law curves of perceived sensation against physical intensity. Electric shock rises steeply, length is a straight line, and area, depth, and brightness curve below it."}<br>
-[Figure 5.7 from Visualization Analysis and Design by Tamarna Munzner](https://www.oreilly.com/library/view/visualization-analysis-and/9781466508910/)
+Figure 5.7 from @munzner2014
 </center><br>
 
 ## Perception and Encodings
@@ -82,7 +82,7 @@ which is important when working with ordinal, interval or ratio data.
 
 <center>
 ![](/images/Mackinlay_16-Figure14-1.png){fig-alt="Mackinlay's ranking of perceptual tasks from more to less accurate (position, length, angle and slope, area, volume, color and density), and how the ranking changes for quantitative, ordinal, and nominal data."}
-*[Jock Mackinlay, 1986, Computer Science ACM Trans. Graph.](https://doi.org/10.1145/22949.22950)*
+*From @mackinlay1986*
 </center><br>
 
 From most to least accurate by magnitude perception:
@@ -120,7 +120,7 @@ From most to least accurate by magnitude perception:
 
 “No matter how clever the choice of the information, and no matter how
 technologically impressive the encoding, a visualization fails if the decoding
-fails” (Cleveland 1983). But how do we detect if our encodings have failed?
+fails” [@cleveland1994]. But how do we detect if our encodings have failed?
 Munzner uses the principles of expressiveness and effectiveness to help us
 evaluate our data visualizations.
 
@@ -171,7 +171,7 @@ judgements regarding their graphical dimension.
 
 <center>
 ![](/images/ware_information_visualization.PNG){fig-alt="Colin Ware's figure of coding pairs, from more integral (red-green with yellow-blue, x-size with y-size) to more separable (location with color)."}<br>
-*[Colin Ware (2019) "Information Visualization"](https://www.elsevier.com/books/information-visualization/ware/978-0-12-812875-6)*
+*From @ware2020*
 </center>
 
 ## Gestalt Principles
@@ -227,6 +227,4 @@ channels together to create expressive and effective data visualizations:
 
 ![](/images/gestalt_principles.PNG){fig-alt="Table of Gestalt principles (symmetry, parallelism, smallness, proximity, similarity, good continuation) with an example stimulus and grouping for each."}
 *Gestalt principles for perpetual grouping and figure-ground segregation. From
-'Gestalt Principles for Attention and Segmentation in Natural and Artificial
-Vision Systems' by
-G. Kootstra, N. Bergstrom, D. Kragic (2011).*
+@kootstra2011.*
