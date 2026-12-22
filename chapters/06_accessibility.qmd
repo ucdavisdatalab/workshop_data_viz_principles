@@ -16,7 +16,7 @@ their brightness, and/or shades of a color. Affecting approximately 1 in 12 men
 of your data visualization will perceive its colors differently.
 
 Overall [we're not doing a good job at using color mindfully in our science
-communication](https://doi.org/10.1038/s41467-020-19160-7). If you want to use
+communication](https://doi.org/10.1038/s41467-020-19160-7) [@crameri2020]. If you want to use
 color, here are some recommendations to keep in mind:
 
 **Recommendation 1: Avoid problematic color combinations.** The most common
@@ -32,7 +32,7 @@ To demonstrate why these combinations are problematic, here is a color vision
 test:
 
 ![](/images/nature_color_science_fails.PNG){fig-alt="Color maps viridis, cividis, hawaii, thermal, batlow, and rainbow jet shown as seen with deuteranopia, protanopia, tritanopia, and in grayscale. The rainbow map loses its smooth gradient."}
-*[Crameri, F., Shephard, G.E. & Heron, P.J. The misuse of colour in science communication. Nat Commun 11, 5444 (2020)](https://doi.org/10.1038/s41467-020-19160-7)*
+*From @crameri2020*
 
 **Recommendation 2: Use an online tool to help you pick a colorblind friendly
 palette** depending on your data and visualization needs. Examples include:
@@ -70,9 +70,9 @@ your data visualizations:
 
 Color \& Design:
 
-* [Visualization-Aware Color Design: Aesthetic, Perceptual & Functional Constraints](https://pdfs.semanticscholar.org/f08f/5057726111a9146de85baaf206f53dc7ce2c.pdf)
-* [Common pitfalls of color use](https://serialmentor.com/dataviz/color-pitfalls.html)
-* [An experiment showing how mark type influences color perception in data viz](https://cmci.colorado.edu/visualab/papers/colordiff_vis2017.pdf)
+* [Visualization-Aware Color Design: Aesthetic, Perceptual & Functional Constraints](https://doi.org/10.2312/eurp.20161151) [@szafir2016]
+* [Common pitfalls of color use](https://clauswilke.com/dataviz/color-pitfalls.html) [@wilke2019, ch. 19]
+* [An experiment showing how mark type influences color perception in data viz](https://cmci.colorado.edu/visualab/papers/colordiff_vis2017.pdf) [@szafir2018]
 * [Textures and patterns for colorblindness](https://wearecolorblind.com/resources/textures-js-patterns-for-data-visualization/)
 
 Color Accessibility in R:
